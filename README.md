@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/jamia-millia-islamia-resume-template?ref=github)
 
-![Jamia Millia Islamia Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595d-585b-76b9-ba17-d1556b1c7677/1796801417965.webp)
+![Jamia Millia Islamia Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595d-585b-76b9-ba17-d1556b1c7677/1796801417965.webp)
 
 [Download the sample PDF](jamia-millia-islamia-resume-template.pdf)
 
